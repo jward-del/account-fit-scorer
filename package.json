@@ -1,0 +1,30 @@
+{
+  "name": "account-fit-scorer",
+  "version": "1.0.0",
+  "description": "An explainable account fit score: weighted criteria, evidence quality, confidence, and unknowns kept unknown. Fictional data.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Jonathan Ward (https://jonathanpward.com)",
+  "homepage": "https://jonathanpward.com/lab/fit-scorer/",
+  "exports": {
+    ".": "./src/scorer.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types src/scorer.test.ts",
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22.6"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  },
+  "dependencies": {
+    "preact": "^11.3.0"
+  }
+}
